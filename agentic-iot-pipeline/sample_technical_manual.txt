@@ -1,0 +1,133 @@
+TECHNICAL MANUAL — RAGuard Agentic IoT Pipeline System
+Version 2.0 | Revision Date: September 2026
+Document Reference: TM-RAGUARD-2026-001
+
+==============================================================
+SECTION 1: PIPELINE PRESSURE MANAGEMENT
+==============================================================
+
+1.1 Normal Operating Pressure Range
+Standard pipeline operating pressure is maintained between 65 PSI and 90 PSI.
+Maximum Allowable Working Pressure (MAWP): 120 PSI.
+Minimum safe operating pressure: 50 PSI.
+Target operating pressure for efficiency: 75-80 PSI.
+
+1.2 High Pressure Procedure (Blockage Condition)
+When pressure exceeds 90 PSI with simultaneous flow rate below 2.5 L/min,
+the pipeline is classified as BLOCKAGE event.
+
+Step-by-step blockage response:
+Step 1: Reduce pump speed by 200 RPM immediately to avoid pressure intensification.
+Step 2: Open bypass valve V-02 to redirect flow around blocked segment.
+Step 3: If pressure does not reduce within 10 minutes, alert supervisor.
+Step 4: Deploy mechanical pipeline pig through insertion point P-03 or P-07.
+Step 5: If pig fails, use fiber optic inspection camera model OPC-400.
+Step 6: After clearing, pressure test to 1.5x operating pressure (112 PSI).
+Step 7: Document incident in SCADA event log with timestamp and segment ID.
+
+1.3 Low Pressure Procedure (Leak Detection)
+When pressure drops below 55 PSI or flow rate drops below 2.5 L/min
+without pump speed reduction, classify as LEAK event.
+
+Step-by-step leak response:
+Step 1: Activate Emergency Shutdown System (ESD) for the affected segment.
+Step 2: Close isolation valves IV-01 and IV-02 on both ends of segment.
+Step 3: Conduct acoustic emission scan using AE-Scan 5000 device.
+Step 4: Apply temporary pipe clamp model CL-250 for immediate containment.
+Step 5: Coordinate permanent weld repair within 48 hours of detection.
+Step 6: Pressure test repaired section to 110% operating pressure (82.5 PSI).
+
+==============================================================
+SECTION 2: PUMP OPERATIONS AND MAINTENANCE
+==============================================================
+
+2.1 Normal Pump Operating Parameters
+Baseline pump speed: 1300 RPM
+Minimum safe pump speed: 900 RPM
+Maximum pump speed: 1700 RPM
+Normal energy consumption range: 18-35 kWh
+Degradation alert threshold: Energy > 50 kWh OR Pump Speed < 900 RPM
+
+2.2 Pressure Surge Response
+When pipeline pressure exceeds 95 PSI (surge event):
+Step 1: Throttle pump speed immediately to 1000 RPM.
+Step 2: Open pressure relief valve PRV-01 to 25% open position.
+Step 3: Monitor pressure gauge PG-07 at 1-minute intervals.
+Step 4: Target pressure stabilization below 90 PSI within 15 minutes.
+Step 5: Inspect pump impeller for cavitation damage after pressure stabilized.
+Step 6: Recalibrate pressure relief valve PRV-01 calibration annually.
+
+2.3 Pump Degradation Maintenance
+When energy consumption exceeds 50 kWh at reduced pump speed below 900 RPM:
+Step 1: Schedule maintenance window within 72 hours.
+Step 2: Inspect pump impeller for cavitation, erosion, or corrosion damage.
+Step 3: Replace mechanical seal if vibration measurement exceeds 0.5 mm/s.
+Step 4: Check bearing temperatures using infrared thermometer. Replace if > 70 degrees Celsius.
+Step 5: Service heat exchanger and replace compressor oil.
+Step 6: Calibrate pump speed sensors and energy meters.
+Step 7: Run performance test at 1300 RPM baseline speed.
+Step 8: Verify energy consumption drops below 35 kWh at baseline.
+
+==============================================================
+SECTION 3: FLOW RATE MONITORING
+==============================================================
+
+3.1 Flow Rate Standards
+Normal flow rate: 3.5 to 6.5 L/min
+Low flow alert: Below 2.5 L/min
+High flow alert: Above 7.0 L/min
+
+3.2 Flow Calibration Procedure
+Calibrate flow meters FM-01 through FM-50 quarterly.
+Use calibrated reference meter RM-100 during calibration.
+Document calibration results in SCADA calibration log.
+Replace flow meter element if drift exceeds 2% from reference.
+
+==============================================================
+SECTION 4: TEMPERATURE MANAGEMENT
+==============================================================
+
+4.1 Operating Temperature Ranges
+Normal operating temperature: 25 to 38 degrees Celsius
+High temperature alert: Above 40 degrees Celsius
+Critical temperature alarm: Above 45 degrees Celsius
+
+4.2 High Temperature Response
+If temperature exceeds 40 degrees Celsius:
+Step 1: Check cooling system water flow.
+Step 2: Inspect heat exchanger for fouling.
+Step 3: Reduce pump speed by 10% to reduce heat generation.
+Step 4: If temperature does not drop within 30 minutes, shutdown for inspection.
+
+==============================================================
+SECTION 5: ENERGY MANAGEMENT
+==============================================================
+
+5.1 Energy Consumption Benchmarks
+Normal energy consumption: 18-35 kWh
+Warning threshold: 35-50 kWh
+Critical degradation: Above 50 kWh
+
+5.2 Energy Optimization
+Optimize pump operation for peak efficiency at 1300 RPM.
+Avoid operating pumps below 900 RPM for extended periods.
+Schedule energy intensive operations during off-peak hours.
+Log all energy readings every 15 minutes via SCADA system.
+
+==============================================================
+SECTION 6: SCADA DATA REQUIREMENTS
+==============================================================
+
+6.1 Mandatory Data Points
+Record every 1 minute: timestamp, segment_id, pressure, flow_rate,
+temperature, energy_consumption, pump_speed, valve_status,
+alarm_triggered, event_type.
+
+6.2 Data Retention
+Raw SCADA data: retained for 7 years minimum.
+Alarm events: retained for 10 years minimum.
+Maintenance records: retained for equipment lifetime.
+
+==============================================================
+END OF TECHNICAL MANUAL TM-RAGUARD-2026-001
+==============================================================

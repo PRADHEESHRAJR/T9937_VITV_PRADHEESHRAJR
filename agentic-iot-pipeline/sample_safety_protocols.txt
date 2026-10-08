@@ -1,0 +1,200 @@
+SAFETY PROTOCOLS DOCUMENT — RAGuard Pipeline Safety Framework
+Version 2.0 | Revision Date: September 2026
+Document Reference: SP-RAGUARD-2026-001
+Regulatory Basis: OSHA 29 CFR 1910.147 | API RP 1173 | API 570
+
+==============================================================
+SECTION 1: LOCKOUT / TAGOUT (LOTO) PROCEDURES
+==============================================================
+
+SP-001: LOTO COMPLIANCE — CRITICAL SAFETY RULE
+
+MANDATORY: All maintenance on pressurized pipeline systems requires
+full Lockout/Tagout procedures before any physical work begins.
+Failure to comply is grounds for immediate work stoppage and disciplinary action.
+
+LOTO Procedure Steps:
+Step 1: Notify operations supervisor and SCADA control room of planned maintenance.
+Step 2: Identify all energy sources connected to the pipeline segment.
+Step 3: Shut down equipment using the normal stopping procedure.
+Step 4: Isolate energy source by closing isolation valves IV-01 and IV-02.
+Step 5: Apply lockout hasp and individual lock to each isolation valve.
+Step 6: Attach danger tag with technician name, date, and contact number.
+Step 7: Verify zero energy state using calibrated pressure gauge PG-07.
+Step 8: Bleed residual pressure through bleed valve BV-01.
+Step 9: Verify zero pressure confirmed before any physical work begins.
+
+LOTO Release Procedure:
+Step 1: Ensure all tools and personnel are clear of pipeline area.
+Step 2: Remove all individual locks and danger tags.
+Step 3: Remove lockout hasp from isolation valves.
+Step 4: Restore energy in reverse order of isolation.
+Step 5: Notify supervisor and control room that maintenance is complete.
+
+NEVER perform repairs on pressurized pipeline segments.
+NEVER bypass or override the LOTO system under any circumstances.
+Maximum Allowable Working Pressure (MAWP): 120 PSI.
+IMMEDIATE emergency shutdown required if pressure exceeds 120 PSI.
+
+==============================================================
+SECTION 2: PERSONAL PROTECTIVE EQUIPMENT (PPE)
+==============================================================
+
+SP-002: MANDATORY PPE FOR ALL PIPELINE MAINTENANCE
+
+Full PPE is required for ALL maintenance tasks without exception.
+PPE requirements for oil and gas pipeline operations:
+
+Required PPE Items:
+- Fireproof coveralls (NFPA 70E rating minimum)
+- Chemical splash goggles (ANSI Z87.1 rated)
+- Flame-resistant gloves (API recommended)
+- Steel-toed safety boots (ASTM F2413 rated)
+- Hard hat (Class G or E rating)
+- H2S personal gas detector (alarm at 1 ppm)
+- Multi-gas detector for LEL, O2, CO, H2S monitoring
+
+Additional PPE for High-Risk Operations:
+- Self-contained breathing apparatus (SCBA) for confined space entry
+- Chemical resistant apron for caustic chemical handling
+- Face shield for high-pressure operations above 90 PSI
+
+==============================================================
+SECTION 3: HOT WORK PERMIT SYSTEM
+==============================================================
+
+SP-003: HOT WORK PERMIT — REQUIRED FOR ALL WELDING OPERATIONS
+
+A valid Hot Work Permit must be obtained and displayed before:
+- Any welding, cutting, or grinding operations
+- Any use of open flame near pipeline equipment
+- Any operations that generate sparks
+
+Hot Work Permit Requirements:
+Step 1: Submit Hot Work Permit application 24 hours before planned work.
+Step 2: Conduct atmospheric testing within 1 hour before work begins.
+Step 3: Verify LEL (Lower Explosive Limit) is below 10% before starting.
+Step 4: Assign dedicated fire watch person for duration of hot work.
+Step 5: Position fire suppression equipment within 10 feet of work area.
+Step 6: Conduct atmospheric monitoring every 30 minutes during work.
+Step 7: Fire watch must continue 30 minutes after hot work completion.
+
+NEVER weld on live pressurized pipeline segments.
+NEVER conduct hot work when atmospheric monitoring shows LEL above 10%.
+Wind direction assessment mandatory before any hot work in outdoor areas.
+
+==============================================================
+SECTION 4: TWO-PERSON SAFETY RULE
+==============================================================
+
+SP-004: MINIMUM TWO-PERSON CREW FOR HIGH-PRESSURE MAINTENANCE
+
+A minimum of two qualified persons must be present for:
+- Any maintenance operation when pipeline pressure exceeds 60 PSI
+- Any emergency shutdown or ESD activation
+- Any confined space entry operations
+- Any work performed during nighttime hours or adverse weather
+
+Two-Person Rule Procedures:
+Person 1 (Primary Technician): Performs the physical maintenance work.
+Person 2 (Safety Observer): Monitors conditions, maintains communication,
+                             and is prepared to call for emergency assistance.
+
+The Safety Observer must:
+- Maintain continuous visual or radio contact with Primary Technician
+- Monitor gas detection equipment continuously
+- Know location of emergency shutdown switches
+- Have emergency contact numbers readily available (Control Room: ext. 200)
+
+==============================================================
+SECTION 5: PRESSURE LIMIT SAFETY RULES
+==============================================================
+
+SP-005: ABSOLUTE PRESSURE LIMITS — CRITICAL
+
+Maximum Allowable Working Pressure (MAWP): 120 PSI — NEVER EXCEED
+High Pressure Alert: 90 PSI — reduce immediately
+Surge Emergency Threshold: 100 PSI — activate ESD
+
+Emergency Actions for Pressure Exceedances:
+If pressure reaches 100-120 PSI:
+Step 1: Throttle pump to minimum speed immediately.
+Step 2: Open pressure relief valve PRV-01.
+Step 3: Alert supervisor and control room immediately.
+Step 4: If pressure does not decrease in 5 minutes, activate ESD.
+
+If pressure exceeds 120 PSI:
+Step 1: IMMEDIATELY activate Emergency Shutdown System (ESD).
+Step 2: Evacuate all personnel from 200-foot exclusion zone.
+Step 3: Call emergency response team (Emergency: ext. 911).
+Step 4: Do not re-enter area until pressure confirmed below 90 PSI.
+
+NEVER attempt physical maintenance while pressure exceeds 90 PSI.
+NEVER disable pressure relief valves or interlock systems.
+NEVER override Emergency Management System (EMS) under any conditions.
+
+==============================================================
+SECTION 6: LEAK EMERGENCY RESPONSE
+==============================================================
+
+SP-006: PIPELINE LEAK EMERGENCY PROTOCOL
+
+Signs of a pipeline leak:
+- Pressure drop below 55 PSI without pump speed reduction
+- Flow rate drop below 2.5 L/min without intentional throttling
+- Visual observation of fluid or vapor release
+- H2S alarm activation on personal gas detector
+
+Immediate Leak Response Actions (within 60 seconds):
+Step 1: Evacuate all non-essential personnel from 500-foot exclusion zone.
+Step 2: Activate Emergency Shutdown System (ESD) from control panel.
+Step 3: Close isolation valves IV-01 and IV-02 for affected segment.
+Step 4: Report to SCADA control room immediately (ext. 200).
+Step 5: Activate continuous atmospheric monitoring in affected area.
+
+Do NOT attempt to manually stop a large active leak.
+Do NOT re-enter exclusion zone without SCBA equipment.
+Do NOT allow ignition sources within 500 feet of active leak.
+Maintain continuous wind direction awareness to position personnel upwind.
+
+==============================================================
+SECTION 7: CONFINED SPACE ENTRY
+==============================================================
+
+SP-007: CONFINED SPACE ENTRY PROCEDURE
+
+Pipeline inspection pits, valve chambers, and underground segments
+are classified as Permit-Required Confined Spaces.
+
+Confined Space Entry Requirements:
+Step 1: Obtain Confined Space Entry Permit before entry.
+Step 2: Test atmosphere for O2 (19.5-23.5%), LEL (<10%), H2S (<1ppm), CO (<35ppm).
+Step 3: Assign Entry Supervisor, Authorized Entrant, and Attendant.
+Step 4: Establish continuous communication between entrant and attendant.
+Step 5: Have rescue equipment and emergency contacts available.
+Step 6: Monitor atmosphere continuously during entry.
+Step 7: If any alarm activates, evacuate immediately — do NOT investigate first.
+
+==============================================================
+SECTION 8: INCIDENT REPORTING
+==============================================================
+
+SP-008: MANDATORY INCIDENT REPORTING
+
+ALL incidents, near-misses, and safety observations must be reported.
+Report within 1 hour: Any injury, leak, pressure exceedance, or ESD activation.
+Report within 24 hours: Near-misses, equipment failures, safety observations.
+
+Incident Report must include:
+- Date, time, and location of incident
+- Personnel involved (names and employee IDs)
+- Description of what happened and equipment affected
+- SCADA data from the time of incident (segment ID, readings)
+- Immediate actions taken
+- Recommended corrective actions
+
+Submit reports to: Safety Management System (SMS) portal or Safety Officer.
+
+==============================================================
+END OF SAFETY PROTOCOLS DOCUMENT SP-RAGUARD-2026-001
+==============================================================

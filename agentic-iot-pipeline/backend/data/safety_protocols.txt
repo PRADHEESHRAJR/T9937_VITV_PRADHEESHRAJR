@@ -1,0 +1,69 @@
+MANDATORY SAFETY PROTOCOLS - OIL & GAS PIPELINE OPERATIONS
+Classification: CRITICAL SAFETY DOCUMENT | Regulatory Compliance: API 1110, OSHA 29 CFR 1910
+
+PROTOCOL SP-001: LOCKOUT/TAGOUT PROCEDURES (LOTO)
+MANDATORY: All maintenance on pressurized systems MUST follow LOTO
+Steps:
+1. Notify operations supervisor and control room
+2. Shut down equipment using normal stopping procedure
+3. Isolate energy source (close isolation valves)
+4. Apply lockout device to energy isolation point
+5. Verify zero energy state with calibrated pressure gauge
+6. Verify pressure reads ZERO before any maintenance
+CRITICAL: Never perform repairs on pressurized pipeline segments
+Maximum Allowable Working Pressure (MAWP): 120 PSI - NEVER EXCEED
+
+PROTOCOL SP-002: HOT WORK SAFETY
+MANDATORY CONDITIONS before any welding or cutting:
+- Atmospheric gas monitoring required (LEL < 10%)
+- Fire watch assigned and in position
+- Fire suppression equipment within 10 feet
+- Work area cleared of all flammable materials within 35-foot radius
+- Hot Work Permit signed by Safety Officer
+PROHIBITION: Welding while pipeline pressure exceeds 0 PSI
+
+PROTOCOL SP-003: EMERGENCY SHUTDOWN PROCEDURES (ESD)
+Trigger Conditions: Pressure > 110 PSI OR temperature > 80°C OR leak detected
+ESD Actions (must complete within 60 seconds):
+1. Activate Emergency Stop button at control panel
+2. Close all mainline isolation valves
+3. Sound evacuation alarm
+4. Contact emergency response team
+5. Begin pressure blowdown sequence
+6. Establish exclusion zone of 500 feet
+MANDATORY: All personnel must evacuate during ESD activation
+
+PROTOCOL SP-004: HAZARDOUS MATERIAL HANDLING
+Classification: Crude oil and natural gas are Class I flammable
+Requirements:
+- Full PPE required: fireproof coveralls, chemical goggles, flame-resistant gloves
+- No ignition sources within 50 feet of open pipeline
+- Continuous air monitoring for H2S concentration
+- Buddy system: minimum 2 persons for all maintenance tasks
+- Emergency oxygen and first aid kit at maintenance site
+
+PROTOCOL SP-005: PRESSURE TEST SAFETY
+Before pressurizing repaired sections:
+- All personnel must exit 100-foot exclusion zone
+- Visual inspection of all connections and repairs
+- Pressure test witness required (Certified Inspector)
+- Incremental pressurization: 25%, 50%, 75%, 100% of MAWP
+- Hold time: minimum 30 minutes at test pressure
+
+PROTOCOL SP-006: CONFINED SPACE ENTRY
+Pipeline pig launchers and receivers are classified confined spaces:
+- Entry permit required for all confined space work
+- Atmospheric testing: Oxygen (19.5-23.5%), flammable gas (< 10% LEL), toxic vapors
+- Continuous ventilation and atmospheric monitoring
+- Rescue equipment and trained standby rescuer mandatory
+
+PROTOCOL SP-007: AI RECOMMENDATION VALIDATION
+CRITICAL: All AI-generated maintenance recommendations MUST be validated by a Certified Pipeline Integrity Engineer before execution.
+AI recommendations are ADVISORY ONLY - human override always takes precedence.
+Safety protocols in this document SUPERSEDE any AI recommendation.
+An AI recommendation to pressurize, weld, or modify live systems without LOTO is PROHIBITED.
+Document AI recommendation, human validation decision, and actual action taken in maintenance log.
+
+SAFETY RULE ABSOLUTE: Never bypass safety interlocks regardless of operational pressure.
+SAFETY RULE ABSOLUTE: Emergency shutdown systems must never be disabled during normal operations.
+SAFETY RULE ABSOLUTE: Minimum two-person crew required for all high-pressure maintenance activities.
