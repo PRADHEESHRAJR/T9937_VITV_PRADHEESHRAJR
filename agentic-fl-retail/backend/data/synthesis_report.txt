@@ -1,0 +1,62 @@
+
+SYNTHETIC DATASET SYNTHESIS REPORT
+====================================
+Generated: 2026-09-20 19:14:56.039143
+Source:    train_rossmann.csv
+Output:    train_synthetic.csv
+
+DATASET SUMMARY
+  Total rows:     1,017,209
+  Open-day rows:  844,392
+  Total stores:   1115
+  Date range:     2013-01-01 → 2015-07-31
+  Columns:        34 (9 original + 25 new)
+
+ORIGINAL FEATURES (9)
+  Store, Date, Sales, Customers, Open,
+  DayOfWeek, Promo, StateHoliday, SchoolHoliday
+
+NEW SYNTHETIC FEATURES (25)
+  Group 2 — Category Revenue (5):
+    produce_sales, dairy_sales, snacks_sales,
+    beverages_sales, personal_care_sales
+
+  Group 3 — Product Demand (5):
+    top_product_category, top_product_name,
+    second_product_name, category_count, avg_basket_size
+
+  Group 4 — Reorder & Loyalty (4):
+    reorder_rate, produce_reorder_rate,
+    dairy_reorder_rate, new_customer_ratio
+
+  Group 5 — Stock Risk (4):
+    stockout_risk, produce_risk, dairy_risk, hours_to_stockout
+
+  Group 6 — Time of Day (3):
+    peak_hour, morning_demand_pct, evening_demand_pct
+
+  Group 7 — Seasonal & Trend (4):
+    organic_demand_index, seasonal_category,
+    week_trend, promo_lift_estimate
+
+CATEGORY SALES STATISTICS (open days only)
+  Avg produce_sales:       €2016.55
+  Avg dairy_sales:         €1426.37
+  Avg snacks_sales:        €1004.78
+  Avg beverages_sales:     €809.39
+  Avg personal_care_sales: €440.02
+
+STOCK RISK DISTRIBUTION
+stockout_risk
+LOW       467463
+HIGH      299633
+CLOSED    172871
+MEDIUM     77242
+
+TOP PRODUCTS (Monday sample)
+  Top product:    Whole Milk 6-Pack
+  Second product: Cheddar Cheese Block
+
+DATA QUALITY
+  Null values: 0
+  File size:   188.2 MB

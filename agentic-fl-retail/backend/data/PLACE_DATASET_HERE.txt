@@ -1,0 +1,13 @@
+PLACE YOUR DATASET FILE HERE
+==================================
+
+Filename: train_rossmann.csv
+Source: https://www.kaggle.com/c/rossmann-store-sales/data
+
+Steps:
+1. Go to https://www.kaggle.com/c/rossmann-store-sales/data
+2. Download train.csv
+3. Rename it to: train_rossmann.csv
+4. Place it in THIS folder (backend/data/)
+
+The file should be at: backend/data/train_rossmann.csv
